@@ -71,22 +71,6 @@ This project presents an interactive **E-Commerce Return & Refund Analytics Dash
 
 ---
 
-## 📷 Dashboard Preview
-
-### Dashboard - Overview
-
-![Dashboard 1](Images/dashboard_1.png)
-
-### Dashboard - Charts
-
-![Dashboard 2](Images/dashboard_2.png)
-
-### Dashboard - Additional Analysis
-
-![Dashboard 3](Images/dashboard_3.png)
-
----
-
 ## 📁 Project Structure
 
 ```
